@@ -1,0 +1,8 @@
+name: H1 reusable fork token clamp caller
+on:
+  pull_request:
+permissions:
+  contents: write
+jobs:
+  call:
+    uses: ./.github/workflows/reusable.yml
